@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>James Mark Gregorio - Portfolio</title>
+    <link rel="stylesheet" href="KILIGGREGORIOGWAPO123.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- COVER PAGE (YOUR HOMEPAGE) -->
+    <div id="coverPage" class="cover-page animated-page active">
+        <nav class="top-nav">
+            <div class="nav-brand">GREGORIO</div>
+            <div class="nav-menu">
+                <button onclick="showMainPage()">About Me</button>
+                <button onclick="showProjectsPage()">Projects</button>
+                <button onclick="showGamePage()">Mini-Game</button>
+            </div>
+            <a href="mailto:13jamesmark@gmail.com" class="nav-email">13jamesmark@gmail.com</a>
+        </nav>
+
+        <div class="hero-container">
+            <div class="hero-left">
+                <h1>Personal <span class="accent-text">Digital Portfolio</span></h1>
+                <div class="hero-role">Computer Science Student</div>
+                <p class="hero-description">
+                    Welcome to my portfolio! I'm a Computer Science student passionate about technology, PC hardware, gaming, and bringing creative ideas to life through coding.
+                </p>
+                <div class="hero-actions">
+                    <button class="btn-primary" onclick="showMainPage()">VIEW PROFILE</button>
+                    <button class="btn-secondary" onclick="showProjectsPage()">MY PROJECTS</button>
+                    <button class="btn-secondary" onclick="showGamePage()">PLAY GAME</button>
+                </div>
+            </div>
+
+            <div class="hero-right">
+                <div class="floating-card card-mini">
+                    <span class="badge-label">LANGUAGES</span>
+                    <p>Python, Java, HTML</p>
+                </div>
+
+                <div class="floating-card card-main">
+                    <div class="avatar-box">
+                        <img src="profile.jpg" alt="James Mark Gregorio">
+                    </div>
+                    <h3>James Mark Gregorio</h3>
+                    <span>AISAT Dasmariñas</span>
+                </div>
+
+                <div class="floating-card card-badge">
+                    <span class="badge-label">STATUS</span>
+                    <p>2nd Year BSCS</p>
+                </div>
+
+                <div class="floating-card card-motto">
+                    <span class="badge-label">MOTTO</span>
+                    <p>"The pain that you've been feeling, cannot compare to the joy that is coming"</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN PROFILE DASHBOARD (VIEW PROFILE PAGE) -->
+    <div id="mainPage" class="main-page animated-page">
+        <div class="dashboard-layout">
+            <aside class="sidebar">
+                <div class="profile-img-container">
+                    <img src="profile.jpg" alt="James Mark Gregorio">
+                </div>
+                <h2>James Mark Gregorio</h2>
+                <div class="sidebar-role">Computer Science Student</div>
+
+                <div class="info-list">
+                    <div class="info-item"><span class="info-label">School:</span><span class="info-val">AISAT Dasmariñas</span></div>
+                    <div class="info-item"><span class="info-label">Program:</span><span class="info-val">BSCS - 2nd Year</span></div>
+                    <div class="info-item"><span class="info-label">City:</span><span class="info-val">Dasmariñas, PH</span></div>
+                </div>
+
+                <div class="section-heading">TECH STACK</div>
+                <div class="progress-group"><div class="progress-label"><span>Python</span><span>90%</span></div><div class="bar-bg"><div class="bar-fill" style="width: 90%;"></div></div></div>
+                <div class="progress-group"><div class="progress-label"><span>HTML / CSS</span><span>95%</span></div><div class="bar-bg"><div class="bar-fill" style="width: 95%;"></div></div></div>
+                <div class="progress-group"><div class="progress-label"><span>Java</span><span>85%</span></div><div class="bar-bg"><div class="bar-fill" style="width: 85%;"></div></div></div>
+                <div class="progress-group"><div class="progress-label"><span>JavaScript</span><span>80%</span></div><div class="bar-bg"><div class="bar-fill" style="width: 80%;"></div></div></div>
+
+                <div class="section-heading">HARDWARE & SKILLS</div>
+                <ul class="check-list">
+                    <li><span class="check-icon">✓</span> Desktop PC Assembly</li>
+                    <li><span class="check-icon">✓</span> BIOS / CMOS Diagnostics</li>
+                    <li><span class="check-icon">✓</span> Hardware Troubleshooting</li>
+                    <li><span class="check-icon">✓</span> Video Editing (CapCut)</li>
+                </ul>
+            </aside>
+
+            <main class="main-dashboard">
+                <div class="top-bar-nav">
+                    <button class="btn-dash-back" onclick="backToCoverPage()">← Back to Home</button>
+                    <div style="display: flex; gap: 10px;">
+                        <button class="btn-dash-back" onclick="showGamePage()">Mini-Game</button>
+                        <button class="btn-dash-back" onclick="showProjectsPage()">Projects →</button>
+                    </div>
+                </div>
+
+                <div class="hero-banner">
+                    <h1>Welcome to my Personal<br>Digital Portfolio!</h1>
+                    <div class="code-sub">&lt;code&gt;Crafting Code &amp; Technical Experiences.&lt;/code&gt;</div>
+                </div>
+
+                <div class="stats-row">
+                    <div class="stat-box"><span class="stat-number">2+</span><span class="stat-desc">Years Academic<br>Study</span></div>
+                    <div class="stat-box"><span class="stat-number">4+</span><span class="stat-desc">Programming<br>Languages</span></div>
+                    <div class="stat-box"><span class="stat-number">3+</span><span class="stat-desc">Featured Tech<br>Projects</span></div>
+                </div>
+
+                <h2 class="grid-title">My Services &amp; Specialties</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <h3>Software Development</h3>
+                        <p>Building clean tools, scripts, and software logic using Python, Java, and JavaScript.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Systems Configuration</h3>
+                        <p>OS installs, BIOS setup, CMOS diagnostics, and hardware recovery.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Hardware Maintenance</h3>
+                        <p>Custom PC builds, component diagnostics, and thermal maintenance.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Digital Creation</h3>
+                        <p>Video editing, formatting short-form videos (9:16 layout), and media management.</p>
+                    </div>
+                </div>
+
+                <div class="motto-card-dash">
+                    <h4>Personal Motto</h4>
+                    <p>"The pain that you've been feeling, cannot compare to the joy that is coming"</p>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- PROJECTS PAGE -->
+    <div id="customPage" class="custom-page animated-page">
+        <div class="top-bar-right">
+            <button class="btn-back" onclick="backToCoverPage()">← Back to Home</button>
+        </div>
+
+        <h2 class="accent-title">Featured Projects</h2>
+        <p class="projects-subtitle">A collection of software, web applications, and technical projects I've built.</p>
+
+        <div class="projects-grid">
+            <div class="card project-card">
+                <div class="project-img-container">
+                    <img src="project1.jpg" alt="Personal Digital Portfolio Preview">
+                </div>
+                <h3>Personal Digital Portfolio</h3>
+                <p>A multi-page, dark-themed responsive portfolio showcasing programming languages, technical skills, and projects.</p>
+                <div class="pill-list">
+                    <span class="pill">HTML</span>
+                    <span class="pill">CSS</span>
+                    <span class="pill">JavaScript</span>
+                </div>
+                <div class="project-links">
+                    <a href="https://github.com/yourusername/your-repo" target="_blank" rel="noopener noreferrer" class="btn-project-link">GitHub</a>
+                    <a href="https://yourdemo.com" target="_blank" rel="noopener noreferrer" class="btn-project-link primary">Live Demo</a>
+                </div>
+            </div>
+
+            <div class="card project-card">
+                <div class="project-img-container">
+                    <img src="Capture.PNG" alt="A School Time Capsule Preview">
+                </div>
+                <h3>A School Time Capsule</h3>
+                <p>A website showcasing student projects and memories from different academic years.</p>
+                <div class="pill-list">
+                    <span class="pill">HTML</span>
+                    <span class="pill">CSS</span>
+                    <span class="pill">JavaScript</span>
+                </div>
+                <div class="project-links">
+                    <a href="https://13jamesmark-source.github.io/time-capsule/" target="_blank" rel="noopener noreferrer" class="btn-project-link">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card project-card">
+                <div class="project-img-container">
+                    <img src="Capture2.PNG" alt="Video Editing & Media Assets Preview">
+                </div>
+                <h3>A personal Youtube Channel</h3>
+                <p>A collection of videos showcasing my journey and experiences.</p>
+                <div class="pill-list">
+                    <span class="pill">YouTube</span>
+                    <span class="pill">Content Creation</span>
+                </div>
+                <div class="project-links">
+                    <a href="https://www.youtube.com/@jamesmark13" target="_blank" rel="noopener noreferrer" class="btn-project-link primary">Watch Video</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- DEDICATED MINI-GAME PAGE -->
+    <div id="gamePage" class="game-page animated-page">
+        <div class="top-bar-nav">
+            <button class="btn-dash-back" onclick="backToCoverPage()">← Back to Home</button>
+            <button class="btn-dash-back" onclick="showProjectsPage()">Projects →</button>
+        </div>
+
+        <h2 class="accent-title" style="margin-bottom: 18px;">Arcade Mini-Game</h2>
+
+        <div class="card game-showcase-card">
+            <div class="game-header">
+                <div>
+                    <span class="badge-label">Interactive JS Project</span>
+                    <h3 style="font-size: 24px; color: #ffffff;">Gold Rim Shootout</h3>
+                    <p style="color: #c9d0de; font-size: 14px;">Click &amp; drag the basketball to aim the dotted arc, then release to shoot! (Hoop moves after 3 baskets)</p>
+                </div>
+                <div class="game-scoreboard">
+                    <div class="score-pill">SCORE: <span id="bballScore">0</span></div>
+                    <div class="score-pill">BEST: <span id="bballHigh">0</span></div>
+                    <button class="btn-project-link" onclick="resetBasketballGame()">Reset</button>
+                </div>
+            </div>
+
+            <div class="canvas-wrapper">
+                <canvas id="basketballCanvas" width="800" height="420"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <script src="KILIGGREGORIOGWAPO123.js"></script>
+</body>
+</html>
