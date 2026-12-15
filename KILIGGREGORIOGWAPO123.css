@@ -78,6 +78,8 @@ body {
     display: flex;
     gap: 22px;
     align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
 }
 
 .nav-menu button {
@@ -226,7 +228,7 @@ body {
     transform: translateY(-6px);
 }
 
-/* 1. PASSION / FOCUS (Top Right - Expanded & Shifted Far Right) */
+/* 1. PASSION / FOCUS */
 .card-mini {
     top: 0px;
     left: 410px;
@@ -234,7 +236,7 @@ body {
     z-index: 3;
 }
 
-/* 2. NAME (Center Left - Expanded & Shifted Right) */
+/* 2. NAME */
 .card-main {
     top: 30px;
     left: 110px;
@@ -272,7 +274,7 @@ body {
     color: #eee8aa;
 }
 
-/* 3. STATUS (Nested below Name - Expanded & Shifted Right) */
+/* 3. STATUS */
 .card-badge {
     top: 330px;
     left: 250px;
@@ -281,7 +283,7 @@ body {
     z-index: 4;
 }
 
-/* 4. MOTTO (Lower Left - Expanded & Shifted Right to keep full quote clear) */
+/* 4. MOTTO */
 .card-motto {
     top: 410px;
     left: 10px;
@@ -775,6 +777,12 @@ body {
     margin-bottom: 25px;
 }
 
+.dash-nav-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
 .btn-dash-back {
     background: #fff4b3;
     border: none;
@@ -795,7 +803,7 @@ body {
 
 .hero-banner {
     width: 100%;
-    height: 240px;
+    min-height: 240px;
     background: linear-gradient(rgba(18, 24, 33, 0.8), rgba(18, 24, 33, 0.9)), url('bg.avif');
     background-size: cover;
     background-position: center;
@@ -916,6 +924,20 @@ body {
 }
 
 /* ===== BASKETBALL SHOOTOUT GAME STYLING ===== */
+.game-page-title {
+    margin-bottom: 18px;
+}
+
+.game-title {
+    font-size: 24px;
+    color: #ffffff;
+}
+
+.game-instructions {
+    color: #c9d0de;
+    font-size: 14px;
+}
+
 .game-showcase-card {
     border: 2px solid #fff4b3;
     background: #121821;
@@ -971,21 +993,40 @@ body {
     cursor: grabbing;
 }
 
-/* ===== RESPONSIVE STYLING ===== */
+/* ===== RESPONSIVE STYLING (PC & MOBILE) ===== */
 @media (max-width: 900px) {
+    .cover-page {
+        padding: 24px 18px;
+    }
+
     .top-nav {
         flex-direction: column;
-        gap: 15px;
-        padding: 20px;
+        gap: 12px;
+        padding: 18px;
+        border-radius: 24px;
     }
 
     .hero-container {
         grid-template-columns: 1fr;
-        padding: 30px 20px;
+        padding: 24px 0;
+        gap: 28px;
+    }
+
+    .hero-left h1 {
+        font-size: 36px;
     }
 
     .hero-right {
-        height: 550px;
+        height: auto;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .floating-card {
+        position: static;
+        width: 100%;
+        padding: 22px;
     }
 
     .hero {
@@ -1014,6 +1055,14 @@ body {
     .main-dashboard {
         margin-left: 0;
         padding: 25px 20px;
+    }
+
+    .hero-banner {
+        padding: 26px 20px;
+    }
+
+    .hero-banner h1 {
+        font-size: 1.65rem;
     }
 
     .stats-row {
