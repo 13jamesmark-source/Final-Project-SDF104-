@@ -14,9 +14,9 @@
         <nav class="top-nav">
             <div class="nav-brand">GREGORIO</div>
             <div class="nav-menu">
-                <button onclick="showMainPage()">About Me</button>
-                <button onclick="showProjectsPage()">Projects</button>
-                <button onclick="showGamePage()">Mini-Game</button>
+                <button type="button" onclick="showMainPage()">About Me</button>
+                <button type="button" onclick="showProjectsPage()">Projects</button>
+                <button type="button" onclick="showGamePage()">Mini-Game</button>
             </div>
             <a href="mailto:13jamesmark@gmail.com" class="nav-email">13jamesmark@gmail.com</a>
         </nav>
@@ -29,9 +29,9 @@
                     Welcome to my portfolio! I'm a Computer Science student passionate about technology, PC hardware, gaming, and bringing creative ideas to life through coding.
                 </p>
                 <div class="hero-actions">
-                    <button class="btn-primary" onclick="showMainPage()">VIEW PROFILE</button>
-                    <button class="btn-secondary" onclick="showProjectsPage()">MY PROJECTS</button>
-                    <button class="btn-secondary" onclick="showGamePage()">PLAY GAME</button>
+                    <button type="button" class="btn-primary" onclick="showMainPage()">VIEW PROFILE</button>
+                    <button type="button" class="btn-secondary" onclick="showProjectsPage()">MY PROJECTS</button>
+                    <button type="button" class="btn-secondary" onclick="showGamePage()">PLAY GAME</button>
                 </div>
             </div>
 
@@ -84,7 +84,7 @@
                 <div class="progress-group"><div class="progress-label"><span>Java</span><span>85%</span></div><div class="bar-bg"><div class="bar-fill" style="width: 85%;"></div></div></div>
                 <div class="progress-group"><div class="progress-label"><span>JavaScript</span><span>80%</span></div><div class="bar-bg"><div class="bar-fill" style="width: 80%;"></div></div></div>
 
-                <div class="section-heading">HARDWARE & SKILLS</div>
+                <div class="section-heading">HARDWARE &amp; SKILLS</div>
                 <ul class="check-list">
                     <li><span class="check-icon">✓</span> Desktop PC Assembly</li>
                     <li><span class="check-icon">✓</span> BIOS / CMOS Diagnostics</li>
@@ -95,10 +95,10 @@
 
             <main class="main-dashboard">
                 <div class="top-bar-nav">
-                    <button class="btn-dash-back" onclick="backToCoverPage()">← Back to Home</button>
-                    <div style="display: flex; gap: 10px;">
-                        <button class="btn-dash-back" onclick="showGamePage()">Mini-Game</button>
-                        <button class="btn-dash-back" onclick="showProjectsPage()">Projects →</button>
+                    <button type="button" class="btn-dash-back" onclick="backToCoverPage()">← Back to Home</button>
+                    <div class="dash-nav-actions">
+                        <button type="button" class="btn-dash-back" onclick="showGamePage()">Mini-Game</button>
+                        <button type="button" class="btn-dash-back" onclick="showProjectsPage()">Projects →</button>
                     </div>
                 </div>
 
@@ -144,7 +144,7 @@
     <!-- PROJECTS PAGE -->
     <div id="customPage" class="custom-page animated-page">
         <div class="top-bar-right">
-            <button class="btn-back" onclick="backToCoverPage()">← Back to Home</button>
+            <button type="button" class="btn-back" onclick="backToCoverPage()">← Back to Home</button>
         </div>
 
         <h2 class="accent-title">Featured Projects</h2>
@@ -203,23 +203,23 @@
     <!-- DEDICATED MINI-GAME PAGE -->
     <div id="gamePage" class="game-page animated-page">
         <div class="top-bar-nav">
-            <button class="btn-dash-back" onclick="backToCoverPage()">← Back to Home</button>
-            <button class="btn-dash-back" onclick="showProjectsPage()">Projects →</button>
+            <button type="button" class="btn-dash-back" onclick="backToCoverPage()">← Back to Home</button>
+            <button type="button" class="btn-dash-back" onclick="showProjectsPage()">Projects →</button>
         </div>
 
-        <h2 class="accent-title" style="margin-bottom: 18px;">Arcade Mini-Game</h2>
+        <h2 class="accent-title game-page-title">Arcade Mini-Game</h2>
 
         <div class="card game-showcase-card">
             <div class="game-header">
                 <div>
                     <span class="badge-label">Interactive JS Project</span>
-                    <h3 style="font-size: 24px; color: #ffffff;">Gold Rim Shootout</h3>
-                    <p style="color: #c9d0de; font-size: 14px;">Click &amp; drag the basketball to aim the dotted arc, then release to shoot! (Hoop moves after 3 baskets)</p>
+                    <h3 class="game-title">Gold Rim Shootout</h3>
+                    <p class="game-instructions">Click &amp; drag the basketball to aim the dotted arc, then release to shoot! (Hoop moves after 3 baskets)</p>
                 </div>
                 <div class="game-scoreboard">
                     <div class="score-pill">SCORE: <span id="bballScore">0</span></div>
                     <div class="score-pill">BEST: <span id="bballHigh">0</span></div>
-                    <button class="btn-project-link" onclick="resetBasketballGame()">Reset</button>
+                    <button type="button" class="btn-project-link" onclick="resetBasketballGame()">Reset</button>
                 </div>
             </div>
 
